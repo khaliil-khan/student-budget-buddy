@@ -2,7 +2,7 @@
 ### PAF-IAST Haripur Edition — Campus Deals & Smart Budgeting Platform
 **Built for DevFest Pakistan '26 Buildathon**
 
-A localized lifestyle discount and allowance-tracking platform built for university students around **PAF-IAST (Mang), Haripur City, and Khanpur Dam**. Everything runs standalone out of the box with a Node.js + Express backend and local JSON datasets — no external API keys required.
+A localized lifestyle discount and allowance-tracking platform built for university students around **PAF-IAST (Mang), Haripur City, and Khanpur Dam**. Everything runs standalone out of the box with a Node.js + Express backend and local JSON datasets ; no external API keys required.
 
 ---
 
