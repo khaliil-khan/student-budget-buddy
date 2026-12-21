@@ -1,0 +1,142 @@
+[
+  {
+    "id": "merch_01",
+    "name": "Mabali Island Lakeside Restaurant",
+    "category": "restaurant",
+    "city": "Haripur",
+    "area": "Khanpur Dam"
+  },
+  {
+    "id": "merch_02",
+    "name": "Cheezious Haripur",
+    "category": "restaurant",
+    "city": "Haripur",
+    "area": "Italian Plaza, Main GT Road"
+  },
+  {
+    "id": "merch_03",
+    "name": "Love & Grill Restaurant",
+    "category": "restaurant",
+    "city": "Haripur",
+    "area": "Main GT Road"
+  },
+  {
+    "id": "merch_04",
+    "name": "Gandhara Castle Resort & Dining",
+    "category": "restaurant",
+    "city": "Haripur",
+    "area": "Khanpur Lake"
+  },
+  {
+    "id": "merch_05",
+    "name": "Isloo Grill & Shinwari",
+    "category": "restaurant",
+    "city": "Haripur",
+    "area": "Akbar Ayub Plaza, GT Road"
+  },
+  {
+    "id": "merch_06",
+    "name": "Khanpur Cafe & Lounge (Pine Top)",
+    "category": "cafe",
+    "city": "Haripur",
+    "area": "Khanpur Dam Road"
+  },
+  {
+    "id": "merch_07",
+    "name": "Mang Tea Point & Cafe",
+    "category": "cafe",
+    "city": "Haripur",
+    "area": "PAF-IAST Campus Gate, Mang"
+  },
+  {
+    "id": "merch_08",
+    "name": "Quetta Chaman Chai & Fast Food",
+    "category": "cafe",
+    "city": "Haripur",
+    "area": "Shah Maqsood Chowk"
+  },
+  {
+    "id": "merch_09",
+    "name": "The Lakeview Lounge",
+    "category": "cafe",
+    "city": "Haripur",
+    "area": "Mabali Bay, Khanpur Dam"
+  },
+  {
+    "id": "merch_10",
+    "name": "Khan's Executive Grooming Salon",
+    "category": "salon",
+    "city": "Haripur",
+    "area": "Circular Road"
+  },
+  {
+    "id": "merch_11",
+    "name": "Sawera Beauty Clinic",
+    "category": "salon",
+    "city": "Haripur",
+    "area": "Main Bazar"
+  },
+  {
+    "id": "merch_12",
+    "name": "Royal Cuts Men's Salon",
+    "category": "salon",
+    "city": "Haripur",
+    "area": "Khalabat Township (KTS)"
+  },
+  {
+    "id": "merch_13",
+    "name": "Pearl Beauty & Hair Care",
+    "category": "salon",
+    "city": "Haripur",
+    "area": "Akbar Ayub Plaza, GT Road"
+  },
+  {
+    "id": "merch_14",
+    "name": "J. Junaid Jamshed",
+    "category": "retail",
+    "city": "Haripur",
+    "area": "Main GT Road"
+  },
+  {
+    "id": "merch_15",
+    "name": "Outfitters Haripur",
+    "category": "retail",
+    "city": "Haripur",
+    "area": "Italian Plaza, GT Road"
+  },
+  {
+    "id": "merch_16",
+    "name": "PAF-IAST Student Mart & Stationery",
+    "category": "retail",
+    "city": "Haripur",
+    "area": "Mang Campus"
+  },
+  {
+    "id": "merch_17",
+    "name": "Oxford Garments & Footwear",
+    "category": "retail",
+    "city": "Haripur",
+    "area": "Circular Road"
+  },
+  {
+    "id": "merch_18",
+    "name": "PAF-IAST Sports Complex & Fitness Gym",
+    "category": "fitness",
+    "city": "Haripur",
+    "area": "Mang Campus"
+  },
+  {
+    "id": "merch_19",
+    "name": "Falcon Fitness Club",
+    "category": "fitness",
+    "city": "Haripur",
+    "area": "KTS Chowk, Khalabat"
+  },
+  {
+    "id": "merch_20",
+    "name": "Muscle Max Gym",
+    "category": "fitness",
+    "city": "Haripur",
+    "area": "Main GT Road"
+  }
+]

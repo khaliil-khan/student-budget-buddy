@@ -1,0 +1,3012 @@
+[
+  {
+    "id": "red_001",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_03",
+    "offer_id": "off_09",
+    "date": "2026-09-19",
+    "time": "19:05:44",
+    "bill_amount": 3540,
+    "saved_amount": 790
+  },
+  {
+    "id": "red_002",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-09-21",
+    "time": "12:40:20",
+    "bill_amount": 2130,
+    "saved_amount": 530
+  },
+  {
+    "id": "red_003",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-09-21",
+    "time": "13:40:58",
+    "bill_amount": 6290,
+    "saved_amount": 1740
+  },
+  {
+    "id": "red_004",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-09-21",
+    "time": "17:34:30",
+    "bill_amount": 3330,
+    "saved_amount": 670
+  },
+  {
+    "id": "red_005",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_08",
+    "offer_id": "off_22",
+    "date": "2026-09-21",
+    "time": "17:36:25",
+    "bill_amount": 1180,
+    "saved_amount": 240
+  },
+  {
+    "id": "red_006",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_13",
+    "offer_id": "off_32",
+    "date": "2026-09-21",
+    "time": "22:06:28",
+    "bill_amount": 8660,
+    "saved_amount": 3460
+  },
+  {
+    "id": "red_007",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-09-22",
+    "time": "14:32:12",
+    "bill_amount": 820,
+    "saved_amount": 250
+  },
+  {
+    "id": "red_008",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-09-22",
+    "time": "15:32:15",
+    "bill_amount": 5990,
+    "saved_amount": 1110
+  },
+  {
+    "id": "red_009",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_03",
+    "offer_id": "off_07",
+    "date": "2026-09-22",
+    "time": "17:26:02",
+    "bill_amount": 1750,
+    "saved_amount": 790
+  },
+  {
+    "id": "red_010",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_35",
+    "date": "2026-09-22",
+    "time": "18:12:01",
+    "bill_amount": 9650,
+    "saved_amount": 1450
+  },
+  {
+    "id": "red_011",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-09-22",
+    "time": "20:15:13",
+    "bill_amount": 3060,
+    "saved_amount": 460
+  },
+  {
+    "id": "red_012",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_11",
+    "offer_id": "off_28",
+    "date": "2026-09-22",
+    "time": "21:09:41",
+    "bill_amount": 4160,
+    "saved_amount": 1840
+  },
+  {
+    "id": "red_013",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-09-22",
+    "time": "21:30:20",
+    "bill_amount": 4020,
+    "saved_amount": 800
+  },
+  {
+    "id": "red_014",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_18",
+    "offer_id": "off_44",
+    "date": "2026-09-22",
+    "time": "22:40:44",
+    "bill_amount": 2910,
+    "saved_amount": 1460
+  },
+  {
+    "id": "red_015",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-09-23",
+    "time": "13:12:55",
+    "bill_amount": 2130,
+    "saved_amount": 890
+  },
+  {
+    "id": "red_016",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_19",
+    "offer_id": "off_48",
+    "date": "2026-09-23",
+    "time": "14:28:53",
+    "bill_amount": 4210,
+    "saved_amount": 770
+  },
+  {
+    "id": "red_017",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-09-23",
+    "time": "18:56:44",
+    "bill_amount": 3460,
+    "saved_amount": 950
+  },
+  {
+    "id": "red_018",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-09-23",
+    "time": "20:08:01",
+    "bill_amount": 660,
+    "saved_amount": 200
+  },
+  {
+    "id": "red_019",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-09-23",
+    "time": "21:29:50",
+    "bill_amount": 2380,
+    "saved_amount": 360
+  },
+  {
+    "id": "red_020",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_01",
+    "offer_id": "off_01",
+    "date": "2026-09-23",
+    "time": "21:30:22",
+    "bill_amount": 3420,
+    "saved_amount": 1610
+  },
+  {
+    "id": "red_021",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-09-24",
+    "time": "12:29:40",
+    "bill_amount": 5990,
+    "saved_amount": 1500
+  },
+  {
+    "id": "red_022",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_16",
+    "offer_id": "off_41",
+    "date": "2026-09-24",
+    "time": "15:36:27",
+    "bill_amount": 1730,
+    "saved_amount": 340
+  },
+  {
+    "id": "red_023",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_13",
+    "offer_id": "off_32",
+    "date": "2026-09-24",
+    "time": "17:45:00",
+    "bill_amount": 6470,
+    "saved_amount": 3050
+  },
+  {
+    "id": "red_024",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-09-25",
+    "time": "18:59:55",
+    "bill_amount": 6030,
+    "saved_amount": 1410
+  },
+  {
+    "id": "red_025",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-09-25",
+    "time": "21:22:54",
+    "bill_amount": 9550,
+    "saved_amount": 2390
+  },
+  {
+    "id": "red_026",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-09-27",
+    "time": "17:48:27",
+    "bill_amount": 2930,
+    "saved_amount": 590
+  },
+  {
+    "id": "red_027",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-09-28",
+    "time": "12:07:36",
+    "bill_amount": 1860,
+    "saved_amount": 880
+  },
+  {
+    "id": "red_028",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-09-28",
+    "time": "12:53:22",
+    "bill_amount": 1080,
+    "saved_amount": 220
+  },
+  {
+    "id": "red_029",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_09",
+    "offer_id": "off_23",
+    "date": "2026-09-28",
+    "time": "14:36:55",
+    "bill_amount": 1970,
+    "saved_amount": 490
+  },
+  {
+    "id": "red_030",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-09-28",
+    "time": "14:46:27",
+    "bill_amount": 3710,
+    "saved_amount": 560
+  },
+  {
+    "id": "red_031",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-09-28",
+    "time": "19:16:39",
+    "bill_amount": 850,
+    "saved_amount": 170
+  },
+  {
+    "id": "red_032",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-09-28",
+    "time": "21:08:17",
+    "bill_amount": 2960,
+    "saved_amount": 1240
+  },
+  {
+    "id": "red_033",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-09-29",
+    "time": "14:26:28",
+    "bill_amount": 2780,
+    "saved_amount": 700
+  },
+  {
+    "id": "red_034",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_12",
+    "offer_id": "off_29",
+    "date": "2026-09-29",
+    "time": "17:10:59",
+    "bill_amount": 1470,
+    "saved_amount": 300
+  },
+  {
+    "id": "red_035",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_19",
+    "offer_id": "off_48",
+    "date": "2026-09-29",
+    "time": "22:49:39",
+    "bill_amount": 3330,
+    "saved_amount": 740
+  },
+  {
+    "id": "red_036",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-09-29",
+    "time": "22:50:12",
+    "bill_amount": 5880,
+    "saved_amount": 1470
+  },
+  {
+    "id": "red_037",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_16",
+    "offer_id": "off_39",
+    "date": "2026-09-30",
+    "time": "13:00:01",
+    "bill_amount": 1170,
+    "saved_amount": 180
+  },
+  {
+    "id": "red_038",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_07",
+    "date": "2026-09-30",
+    "time": "14:34:55",
+    "bill_amount": 1870,
+    "saved_amount": 890
+  },
+  {
+    "id": "red_039",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-09-30",
+    "time": "20:43:47",
+    "bill_amount": 6730,
+    "saved_amount": 1680
+  },
+  {
+    "id": "red_040",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_01",
+    "offer_id": "off_01",
+    "date": "2026-10-01",
+    "time": "14:27:12",
+    "bill_amount": 3740,
+    "saved_amount": 1700
+  },
+  {
+    "id": "red_041",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-10-01",
+    "time": "15:33:22",
+    "bill_amount": 4180,
+    "saved_amount": 940
+  },
+  {
+    "id": "red_042",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-10-01",
+    "time": "21:50:27",
+    "bill_amount": 1150,
+    "saved_amount": 230
+  },
+  {
+    "id": "red_043",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_13",
+    "offer_id": "off_31",
+    "date": "2026-10-02",
+    "time": "17:25:15",
+    "bill_amount": 5030,
+    "saved_amount": 1510
+  },
+  {
+    "id": "red_044",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_20",
+    "offer_id": "off_50",
+    "date": "2026-10-02",
+    "time": "18:16:13",
+    "bill_amount": 3210,
+    "saved_amount": 640
+  },
+  {
+    "id": "red_045",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_14",
+    "offer_id": "off_33",
+    "date": "2026-10-02",
+    "time": "22:27:30",
+    "bill_amount": 4730,
+    "saved_amount": 950
+  },
+  {
+    "id": "red_046",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-10-02",
+    "time": "22:35:01",
+    "bill_amount": 4030,
+    "saved_amount": 1120
+  },
+  {
+    "id": "red_047",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_07",
+    "offer_id": "off_18",
+    "date": "2026-10-03",
+    "time": "13:58:06",
+    "bill_amount": 690,
+    "saved_amount": 130
+  },
+  {
+    "id": "red_048",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_12",
+    "offer_id": "off_29",
+    "date": "2026-10-05",
+    "time": "13:57:46",
+    "bill_amount": 850,
+    "saved_amount": 170
+  },
+  {
+    "id": "red_049",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_07",
+    "offer_id": "off_19",
+    "date": "2026-10-05",
+    "time": "19:24:43",
+    "bill_amount": 1050,
+    "saved_amount": 450
+  },
+  {
+    "id": "red_050",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-10-05",
+    "time": "22:23:09",
+    "bill_amount": 3840,
+    "saved_amount": 710
+  },
+  {
+    "id": "red_051",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_09",
+    "offer_id": "off_23",
+    "date": "2026-10-06",
+    "time": "17:34:44",
+    "bill_amount": 1750,
+    "saved_amount": 440
+  },
+  {
+    "id": "red_052",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_12",
+    "offer_id": "off_29",
+    "date": "2026-10-06",
+    "time": "18:55:11",
+    "bill_amount": 800,
+    "saved_amount": 220
+  },
+  {
+    "id": "red_053",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_16",
+    "offer_id": "off_41",
+    "date": "2026-10-07",
+    "time": "18:37:29",
+    "bill_amount": 1770,
+    "saved_amount": 420
+  },
+  {
+    "id": "red_054",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_11",
+    "offer_id": "off_27",
+    "date": "2026-10-07",
+    "time": "20:58:00",
+    "bill_amount": 3160,
+    "saved_amount": 790
+  },
+  {
+    "id": "red_055",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-10-07",
+    "time": "21:14:22",
+    "bill_amount": 2500,
+    "saved_amount": 600
+  },
+  {
+    "id": "red_056",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-10-07",
+    "time": "22:38:50",
+    "bill_amount": 4420,
+    "saved_amount": 1140
+  },
+  {
+    "id": "red_057",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-10-08",
+    "time": "17:54:17",
+    "bill_amount": 1300,
+    "saved_amount": 600
+  },
+  {
+    "id": "red_058",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_07",
+    "date": "2026-10-08",
+    "time": "18:14:29",
+    "bill_amount": 1790,
+    "saved_amount": 800
+  },
+  {
+    "id": "red_059",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-10-08",
+    "time": "20:40:26",
+    "bill_amount": 1390,
+    "saved_amount": 350
+  },
+  {
+    "id": "red_060",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_08",
+    "offer_id": "off_22",
+    "date": "2026-10-08",
+    "time": "21:51:10",
+    "bill_amount": 1370,
+    "saved_amount": 270
+  },
+  {
+    "id": "red_061",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-10-08",
+    "time": "22:35:45",
+    "bill_amount": 4350,
+    "saved_amount": 650
+  },
+  {
+    "id": "red_062",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-10-08",
+    "time": "22:39:15",
+    "bill_amount": 5230,
+    "saved_amount": 1310
+  },
+  {
+    "id": "red_063",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_18",
+    "offer_id": "off_44",
+    "date": "2026-10-09",
+    "time": "13:11:13",
+    "bill_amount": 3560,
+    "saved_amount": 1780
+  },
+  {
+    "id": "red_064",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-10-09",
+    "time": "14:29:53",
+    "bill_amount": 1710,
+    "saved_amount": 740
+  },
+  {
+    "id": "red_065",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-10-11",
+    "time": "22:17:47",
+    "bill_amount": 3390,
+    "saved_amount": 640
+  },
+  {
+    "id": "red_066",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-10-13",
+    "time": "20:03:18",
+    "bill_amount": 2930,
+    "saved_amount": 720
+  },
+  {
+    "id": "red_067",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-10-13",
+    "time": "20:04:46",
+    "bill_amount": 2250,
+    "saved_amount": 600
+  },
+  {
+    "id": "red_068",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_07",
+    "date": "2026-10-13",
+    "time": "20:24:04",
+    "bill_amount": 2040,
+    "saved_amount": 970
+  },
+  {
+    "id": "red_069",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-10-13",
+    "time": "20:33:52",
+    "bill_amount": 6300,
+    "saved_amount": 2970
+  },
+  {
+    "id": "red_070",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_20",
+    "offer_id": "off_50",
+    "date": "2026-10-13",
+    "time": "20:45:43",
+    "bill_amount": 5760,
+    "saved_amount": 1150
+  },
+  {
+    "id": "red_071",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-10-14",
+    "time": "13:48:05",
+    "bill_amount": 2880,
+    "saved_amount": 430
+  },
+  {
+    "id": "red_072",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-10-14",
+    "time": "14:02:41",
+    "bill_amount": 4320,
+    "saved_amount": 1140
+  },
+  {
+    "id": "red_073",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-10-14",
+    "time": "14:15:14",
+    "bill_amount": 3960,
+    "saved_amount": 910
+  },
+  {
+    "id": "red_074",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_15",
+    "offer_id": "off_36",
+    "date": "2026-10-14",
+    "time": "18:17:32",
+    "bill_amount": 5240,
+    "saved_amount": 2200
+  },
+  {
+    "id": "red_075",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_06",
+    "offer_id": "off_15",
+    "date": "2026-10-14",
+    "time": "20:03:53",
+    "bill_amount": 1080,
+    "saved_amount": 460
+  },
+  {
+    "id": "red_076",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-10-14",
+    "time": "22:19:11",
+    "bill_amount": 2500,
+    "saved_amount": 380
+  },
+  {
+    "id": "red_077",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_19",
+    "offer_id": "off_48",
+    "date": "2026-10-15",
+    "time": "12:00:19",
+    "bill_amount": 3040,
+    "saved_amount": 610
+  },
+  {
+    "id": "red_078",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-10-15",
+    "time": "17:07:16",
+    "bill_amount": 3890,
+    "saved_amount": 580
+  },
+  {
+    "id": "red_079",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-10-15",
+    "time": "22:28:10",
+    "bill_amount": 600,
+    "saved_amount": 180
+  },
+  {
+    "id": "red_080",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_04",
+    "offer_id": "off_10",
+    "date": "2026-10-16",
+    "time": "17:49:55",
+    "bill_amount": 5970,
+    "saved_amount": 1190
+  },
+  {
+    "id": "red_081",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_04",
+    "offer_id": "off_10",
+    "date": "2026-10-16",
+    "time": "21:25:47",
+    "bill_amount": 5660,
+    "saved_amount": 1130
+  },
+  {
+    "id": "red_082",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_09",
+    "date": "2026-10-16",
+    "time": "21:25:48",
+    "bill_amount": 4040,
+    "saved_amount": 890
+  },
+  {
+    "id": "red_083",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-10-16",
+    "time": "21:57:08",
+    "bill_amount": 3860,
+    "saved_amount": 1790
+  },
+  {
+    "id": "red_084",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_06",
+    "offer_id": "off_16",
+    "date": "2026-10-16",
+    "time": "22:18:36",
+    "bill_amount": 1890,
+    "saved_amount": 380
+  },
+  {
+    "id": "red_085",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_13",
+    "offer_id": "off_31",
+    "date": "2026-10-17",
+    "time": "18:10:51",
+    "bill_amount": 3970,
+    "saved_amount": 1190
+  },
+  {
+    "id": "red_086",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_13",
+    "offer_id": "off_31",
+    "date": "2026-10-18",
+    "time": "21:53:17",
+    "bill_amount": 4980,
+    "saved_amount": 1490
+  },
+  {
+    "id": "red_087",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-10-19",
+    "time": "12:39:05",
+    "bill_amount": 1740,
+    "saved_amount": 800
+  },
+  {
+    "id": "red_088",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-10-19",
+    "time": "15:11:31",
+    "bill_amount": 3850,
+    "saved_amount": 770
+  },
+  {
+    "id": "red_089",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-10-19",
+    "time": "18:35:05",
+    "bill_amount": 2030,
+    "saved_amount": 920
+  },
+  {
+    "id": "red_090",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-10-19",
+    "time": "19:42:14",
+    "bill_amount": 1170,
+    "saved_amount": 230
+  },
+  {
+    "id": "red_091",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_01",
+    "offer_id": "off_01",
+    "date": "2026-10-20",
+    "time": "15:03:16",
+    "bill_amount": 5340,
+    "saved_amount": 2120
+  },
+  {
+    "id": "red_092",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_07",
+    "offer_id": "off_18",
+    "date": "2026-10-20",
+    "time": "19:14:41",
+    "bill_amount": 480,
+    "saved_amount": 130
+  },
+  {
+    "id": "red_093",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-10-21",
+    "time": "21:33:15",
+    "bill_amount": 1840,
+    "saved_amount": 460
+  },
+  {
+    "id": "red_094",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-10-21",
+    "time": "21:33:55",
+    "bill_amount": 4120,
+    "saved_amount": 790
+  },
+  {
+    "id": "red_095",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_03",
+    "offer_id": "off_07",
+    "date": "2026-10-22",
+    "time": "13:27:10",
+    "bill_amount": 1620,
+    "saved_amount": 630
+  },
+  {
+    "id": "red_096",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_14",
+    "offer_id": "off_35",
+    "date": "2026-10-22",
+    "time": "14:34:40",
+    "bill_amount": 7310,
+    "saved_amount": 1100
+  },
+  {
+    "id": "red_097",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_09",
+    "offer_id": "off_24",
+    "date": "2026-10-22",
+    "time": "14:45:47",
+    "bill_amount": 1280,
+    "saved_amount": 600
+  },
+  {
+    "id": "red_098",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-10-22",
+    "time": "15:08:31",
+    "bill_amount": 2740,
+    "saved_amount": 410
+  },
+  {
+    "id": "red_099",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_09",
+    "offer_id": "off_23",
+    "date": "2026-10-22",
+    "time": "15:10:20",
+    "bill_amount": 1850,
+    "saved_amount": 460
+  },
+  {
+    "id": "red_100",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-10-22",
+    "time": "17:02:47",
+    "bill_amount": 700,
+    "saved_amount": 210
+  },
+  {
+    "id": "red_101",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_08",
+    "offer_id": "off_22",
+    "date": "2026-10-22",
+    "time": "17:24:04",
+    "bill_amount": 1180,
+    "saved_amount": 240
+  },
+  {
+    "id": "red_102",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_11",
+    "offer_id": "off_28",
+    "date": "2026-10-22",
+    "time": "18:00:54",
+    "bill_amount": 2220,
+    "saved_amount": 910
+  },
+  {
+    "id": "red_103",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_33",
+    "date": "2026-10-22",
+    "time": "18:40:33",
+    "bill_amount": 7630,
+    "saved_amount": 1530
+  },
+  {
+    "id": "red_104",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_13",
+    "offer_id": "off_31",
+    "date": "2026-10-22",
+    "time": "19:36:59",
+    "bill_amount": 7630,
+    "saved_amount": 2290
+  },
+  {
+    "id": "red_105",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_06",
+    "offer_id": "off_15",
+    "date": "2026-10-22",
+    "time": "20:29:32",
+    "bill_amount": 1740,
+    "saved_amount": 750
+  },
+  {
+    "id": "red_106",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_14",
+    "offer_id": "off_33",
+    "date": "2026-10-22",
+    "time": "20:59:11",
+    "bill_amount": 8640,
+    "saved_amount": 1730
+  },
+  {
+    "id": "red_107",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_20",
+    "offer_id": "off_50",
+    "date": "2026-10-23",
+    "time": "15:15:40",
+    "bill_amount": 4060,
+    "saved_amount": 810
+  },
+  {
+    "id": "red_108",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-10-23",
+    "time": "18:01:49",
+    "bill_amount": 2290,
+    "saved_amount": 340
+  },
+  {
+    "id": "red_109",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-10-23",
+    "time": "21:44:16",
+    "bill_amount": 1780,
+    "saved_amount": 780
+  },
+  {
+    "id": "red_110",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_07",
+    "offer_id": "off_18",
+    "date": "2026-10-26",
+    "time": "13:40:02",
+    "bill_amount": 500,
+    "saved_amount": 130
+  },
+  {
+    "id": "red_111",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-10-26",
+    "time": "14:25:10",
+    "bill_amount": 3600,
+    "saved_amount": 720
+  },
+  {
+    "id": "red_112",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-10-26",
+    "time": "17:34:18",
+    "bill_amount": 4600,
+    "saved_amount": 1280
+  },
+  {
+    "id": "red_113",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_08",
+    "offer_id": "off_22",
+    "date": "2026-10-26",
+    "time": "18:03:47",
+    "bill_amount": 1500,
+    "saved_amount": 300
+  },
+  {
+    "id": "red_114",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-10-26",
+    "time": "18:09:27",
+    "bill_amount": 4070,
+    "saved_amount": 610
+  },
+  {
+    "id": "red_115",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-10-26",
+    "time": "18:29:58",
+    "bill_amount": 5140,
+    "saved_amount": 1150
+  },
+  {
+    "id": "red_116",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-10-26",
+    "time": "21:34:50",
+    "bill_amount": 1330,
+    "saved_amount": 340
+  },
+  {
+    "id": "red_117",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-10-27",
+    "time": "12:27:37",
+    "bill_amount": 5230,
+    "saved_amount": 1310
+  },
+  {
+    "id": "red_118",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-10-27",
+    "time": "17:00:13",
+    "bill_amount": 800,
+    "saved_amount": 160
+  },
+  {
+    "id": "red_119",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-10-27",
+    "time": "17:28:47",
+    "bill_amount": 1770,
+    "saved_amount": 760
+  },
+  {
+    "id": "red_120",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_16",
+    "offer_id": "off_40",
+    "date": "2026-10-27",
+    "time": "19:14:44",
+    "bill_amount": 900,
+    "saved_amount": 390
+  },
+  {
+    "id": "red_121",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_06",
+    "offer_id": "off_16",
+    "date": "2026-10-27",
+    "time": "20:41:50",
+    "bill_amount": 2430,
+    "saved_amount": 490
+  },
+  {
+    "id": "red_122",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-10-27",
+    "time": "21:35:07",
+    "bill_amount": 3190,
+    "saved_amount": 600
+  },
+  {
+    "id": "red_123",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-10-28",
+    "time": "12:56:15",
+    "bill_amount": 1890,
+    "saved_amount": 350
+  },
+  {
+    "id": "red_124",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-10-28",
+    "time": "13:55:38",
+    "bill_amount": 560,
+    "saved_amount": 170
+  },
+  {
+    "id": "red_125",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-10-28",
+    "time": "14:17:40",
+    "bill_amount": 2120,
+    "saved_amount": 920
+  },
+  {
+    "id": "red_126",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-10-28",
+    "time": "14:26:16",
+    "bill_amount": 3330,
+    "saved_amount": 1470
+  },
+  {
+    "id": "red_127",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-10-28",
+    "time": "15:10:40",
+    "bill_amount": 2270,
+    "saved_amount": 970
+  },
+  {
+    "id": "red_128",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_15",
+    "offer_id": "off_38",
+    "date": "2026-10-28",
+    "time": "15:47:52",
+    "bill_amount": 7790,
+    "saved_amount": 1540
+  },
+  {
+    "id": "red_129",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_15",
+    "offer_id": "off_37",
+    "date": "2026-10-28",
+    "time": "21:00:01",
+    "bill_amount": 4970,
+    "saved_amount": 990
+  },
+  {
+    "id": "red_130",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-10-28",
+    "time": "22:26:29",
+    "bill_amount": 1210,
+    "saved_amount": 240
+  },
+  {
+    "id": "red_131",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-10-29",
+    "time": "13:29:58",
+    "bill_amount": 2980,
+    "saved_amount": 450
+  },
+  {
+    "id": "red_132",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_08",
+    "offer_id": "off_22",
+    "date": "2026-10-29",
+    "time": "14:16:16",
+    "bill_amount": 910,
+    "saved_amount": 180
+  },
+  {
+    "id": "red_133",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_16",
+    "offer_id": "off_41",
+    "date": "2026-10-29",
+    "time": "17:49:27",
+    "bill_amount": 2860,
+    "saved_amount": 680
+  },
+  {
+    "id": "red_134",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_16",
+    "offer_id": "off_40",
+    "date": "2026-10-29",
+    "time": "19:02:31",
+    "bill_amount": 690,
+    "saved_amount": 270
+  },
+  {
+    "id": "red_135",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_04",
+    "offer_id": "off_10",
+    "date": "2026-10-30",
+    "time": "14:48:51",
+    "bill_amount": 5860,
+    "saved_amount": 1170
+  },
+  {
+    "id": "red_136",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-10-30",
+    "time": "17:43:05",
+    "bill_amount": 2360,
+    "saved_amount": 980
+  },
+  {
+    "id": "red_137",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_18",
+    "offer_id": "off_44",
+    "date": "2026-10-30",
+    "time": "18:41:25",
+    "bill_amount": 3300,
+    "saved_amount": 1650
+  },
+  {
+    "id": "red_138",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-11-02",
+    "time": "14:10:09",
+    "bill_amount": 2750,
+    "saved_amount": 560
+  },
+  {
+    "id": "red_139",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-11-02",
+    "time": "15:39:40",
+    "bill_amount": 1080,
+    "saved_amount": 220
+  },
+  {
+    "id": "red_140",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-11-02",
+    "time": "18:38:30",
+    "bill_amount": 820,
+    "saved_amount": 160
+  },
+  {
+    "id": "red_141",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_16",
+    "offer_id": "off_40",
+    "date": "2026-11-02",
+    "time": "18:48:24",
+    "bill_amount": 840,
+    "saved_amount": 320
+  },
+  {
+    "id": "red_142",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-11-02",
+    "time": "19:34:55",
+    "bill_amount": 6140,
+    "saved_amount": 2720
+  },
+  {
+    "id": "red_143",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_11",
+    "offer_id": "off_27",
+    "date": "2026-11-02",
+    "time": "19:53:51",
+    "bill_amount": 4800,
+    "saved_amount": 1200
+  },
+  {
+    "id": "red_144",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-11-03",
+    "time": "12:48:22",
+    "bill_amount": 910,
+    "saved_amount": 180
+  },
+  {
+    "id": "red_145",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_14",
+    "offer_id": "off_33",
+    "date": "2026-11-03",
+    "time": "13:47:43",
+    "bill_amount": 6860,
+    "saved_amount": 1370
+  },
+  {
+    "id": "red_146",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-11-03",
+    "time": "14:22:35",
+    "bill_amount": 4030,
+    "saved_amount": 810
+  },
+  {
+    "id": "red_147",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-11-03",
+    "time": "22:45:31",
+    "bill_amount": 5530,
+    "saved_amount": 1270
+  },
+  {
+    "id": "red_148",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-11-04",
+    "time": "12:38:55",
+    "bill_amount": 3690,
+    "saved_amount": 810
+  },
+  {
+    "id": "red_149",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_01",
+    "offer_id": "off_01",
+    "date": "2026-11-04",
+    "time": "22:42:05",
+    "bill_amount": 3770,
+    "saved_amount": 1520
+  },
+  {
+    "id": "red_150",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-11-05",
+    "time": "13:05:17",
+    "bill_amount": 5270,
+    "saved_amount": 1020
+  },
+  {
+    "id": "red_151",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-11-05",
+    "time": "18:29:27",
+    "bill_amount": 1380,
+    "saved_amount": 370
+  },
+  {
+    "id": "red_152",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-11-05",
+    "time": "19:48:43",
+    "bill_amount": 2810,
+    "saved_amount": 420
+  },
+  {
+    "id": "red_153",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_06",
+    "offer_id": "off_16",
+    "date": "2026-11-06",
+    "time": "15:19:38",
+    "bill_amount": 2550,
+    "saved_amount": 510
+  },
+  {
+    "id": "red_154",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-11-06",
+    "time": "18:05:26",
+    "bill_amount": 2820,
+    "saved_amount": 1230
+  },
+  {
+    "id": "red_155",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_08",
+    "offer_id": "off_21",
+    "date": "2026-11-06",
+    "time": "21:40:04",
+    "bill_amount": 570,
+    "saved_amount": 220
+  },
+  {
+    "id": "red_156",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-11-08",
+    "time": "15:52:21",
+    "bill_amount": 3620,
+    "saved_amount": 1560
+  },
+  {
+    "id": "red_157",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-11-09",
+    "time": "13:51:06",
+    "bill_amount": 1190,
+    "saved_amount": 240
+  },
+  {
+    "id": "red_158",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_07",
+    "offer_id": "off_18",
+    "date": "2026-11-09",
+    "time": "17:35:51",
+    "bill_amount": 640,
+    "saved_amount": 160
+  },
+  {
+    "id": "red_159",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_10",
+    "offer_id": "off_26",
+    "date": "2026-11-09",
+    "time": "17:41:41",
+    "bill_amount": 2690,
+    "saved_amount": 810
+  },
+  {
+    "id": "red_160",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-11-09",
+    "time": "20:52:21",
+    "bill_amount": 3060,
+    "saved_amount": 720
+  },
+  {
+    "id": "red_161",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_16",
+    "offer_id": "off_39",
+    "date": "2026-11-10",
+    "time": "12:01:11",
+    "bill_amount": 1160,
+    "saved_amount": 170
+  },
+  {
+    "id": "red_162",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_18",
+    "offer_id": "off_44",
+    "date": "2026-11-10",
+    "time": "12:21:27",
+    "bill_amount": 2670,
+    "saved_amount": 1340
+  },
+  {
+    "id": "red_163",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_20",
+    "offer_id": "off_49",
+    "date": "2026-11-10",
+    "time": "12:52:57",
+    "bill_amount": 8120,
+    "saved_amount": 3860
+  },
+  {
+    "id": "red_164",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_02",
+    "offer_id": "off_04",
+    "date": "2026-11-10",
+    "time": "13:46:46",
+    "bill_amount": 3740,
+    "saved_amount": 1610
+  },
+  {
+    "id": "red_165",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_07",
+    "offer_id": "off_19",
+    "date": "2026-11-10",
+    "time": "18:35:43",
+    "bill_amount": 1010,
+    "saved_amount": 430
+  },
+  {
+    "id": "red_166",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_14",
+    "offer_id": "off_35",
+    "date": "2026-11-10",
+    "time": "22:21:15",
+    "bill_amount": 10310,
+    "saved_amount": 1550
+  },
+  {
+    "id": "red_167",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-11-11",
+    "time": "12:03:06",
+    "bill_amount": 550,
+    "saved_amount": 160
+  },
+  {
+    "id": "red_168",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_16",
+    "offer_id": "off_40",
+    "date": "2026-11-11",
+    "time": "13:23:35",
+    "bill_amount": 1030,
+    "saved_amount": 410
+  },
+  {
+    "id": "red_169",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-11-11",
+    "time": "15:20:19",
+    "bill_amount": 3740,
+    "saved_amount": 560
+  },
+  {
+    "id": "red_170",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-11-11",
+    "time": "17:29:11",
+    "bill_amount": 870,
+    "saved_amount": 170
+  },
+  {
+    "id": "red_171",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_03",
+    "offer_id": "off_09",
+    "date": "2026-11-11",
+    "time": "18:37:57",
+    "bill_amount": 2300,
+    "saved_amount": 630
+  },
+  {
+    "id": "red_172",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_12",
+    "offer_id": "off_29",
+    "date": "2026-11-12",
+    "time": "12:16:48",
+    "bill_amount": 1290,
+    "saved_amount": 300
+  },
+  {
+    "id": "red_173",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_07",
+    "offer_id": "off_18",
+    "date": "2026-11-12",
+    "time": "19:17:13",
+    "bill_amount": 460,
+    "saved_amount": 100
+  },
+  {
+    "id": "red_174",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-11-12",
+    "time": "19:29:54",
+    "bill_amount": 6490,
+    "saved_amount": 1620
+  },
+  {
+    "id": "red_175",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-11-12",
+    "time": "21:51:48",
+    "bill_amount": 3680,
+    "saved_amount": 550
+  },
+  {
+    "id": "red_176",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_13",
+    "offer_id": "off_31",
+    "date": "2026-11-13",
+    "time": "15:18:53",
+    "bill_amount": 4670,
+    "saved_amount": 1400
+  },
+  {
+    "id": "red_177",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_12",
+    "offer_id": "off_29",
+    "date": "2026-11-13",
+    "time": "17:53:57",
+    "bill_amount": 810,
+    "saved_amount": 200
+  },
+  {
+    "id": "red_178",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-11-13",
+    "time": "20:06:21",
+    "bill_amount": 3350,
+    "saved_amount": 660
+  },
+  {
+    "id": "red_179",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-11-13",
+    "time": "21:12:23",
+    "bill_amount": 3370,
+    "saved_amount": 640
+  },
+  {
+    "id": "red_180",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-11-13",
+    "time": "21:27:12",
+    "bill_amount": 3590,
+    "saved_amount": 1500
+  },
+  {
+    "id": "red_181",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-11-14",
+    "time": "22:11:10",
+    "bill_amount": 2090,
+    "saved_amount": 490
+  },
+  {
+    "id": "red_182",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-11-15",
+    "time": "22:06:24",
+    "bill_amount": 6280,
+    "saved_amount": 2890
+  },
+  {
+    "id": "red_183",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_07",
+    "offer_id": "off_18",
+    "date": "2026-11-16",
+    "time": "14:24:16",
+    "bill_amount": 480,
+    "saved_amount": 130
+  },
+  {
+    "id": "red_184",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_07",
+    "offer_id": "off_19",
+    "date": "2026-11-16",
+    "time": "14:56:41",
+    "bill_amount": 940,
+    "saved_amount": 410
+  },
+  {
+    "id": "red_185",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-11-16",
+    "time": "18:26:34",
+    "bill_amount": 3110,
+    "saved_amount": 820
+  },
+  {
+    "id": "red_186",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_09",
+    "offer_id": "off_23",
+    "date": "2026-11-16",
+    "time": "20:35:51",
+    "bill_amount": 1910,
+    "saved_amount": 480
+  },
+  {
+    "id": "red_187",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_18",
+    "offer_id": "off_44",
+    "date": "2026-11-16",
+    "time": "22:06:15",
+    "bill_amount": 3610,
+    "saved_amount": 1800
+  },
+  {
+    "id": "red_188",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-11-16",
+    "time": "22:22:40",
+    "bill_amount": 3260,
+    "saved_amount": 490
+  },
+  {
+    "id": "red_189",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-11-16",
+    "time": "22:26:52",
+    "bill_amount": 1910,
+    "saved_amount": 470
+  },
+  {
+    "id": "red_190",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-11-17",
+    "time": "12:41:38",
+    "bill_amount": 2350,
+    "saved_amount": 470
+  },
+  {
+    "id": "red_191",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_19",
+    "offer_id": "off_48",
+    "date": "2026-11-17",
+    "time": "13:14:39",
+    "bill_amount": 3220,
+    "saved_amount": 810
+  },
+  {
+    "id": "red_192",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_06",
+    "offer_id": "off_16",
+    "date": "2026-11-17",
+    "time": "22:10:24",
+    "bill_amount": 2340,
+    "saved_amount": 470
+  },
+  {
+    "id": "red_193",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-11-18",
+    "time": "12:55:21",
+    "bill_amount": 2340,
+    "saved_amount": 560
+  },
+  {
+    "id": "red_194",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_07",
+    "offer_id": "off_19",
+    "date": "2026-11-18",
+    "time": "15:20:45",
+    "bill_amount": 1040,
+    "saved_amount": 470
+  },
+  {
+    "id": "red_195",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_02",
+    "offer_id": "off_04",
+    "date": "2026-11-18",
+    "time": "18:47:06",
+    "bill_amount": 4610,
+    "saved_amount": 1940
+  },
+  {
+    "id": "red_196",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-11-18",
+    "time": "19:07:45",
+    "bill_amount": 4620,
+    "saved_amount": 1230
+  },
+  {
+    "id": "red_197",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_20",
+    "offer_id": "off_50",
+    "date": "2026-11-18",
+    "time": "20:21:00",
+    "bill_amount": 2970,
+    "saved_amount": 590
+  },
+  {
+    "id": "red_198",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-11-19",
+    "time": "12:23:26",
+    "bill_amount": 650,
+    "saved_amount": 200
+  },
+  {
+    "id": "red_199",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-11-19",
+    "time": "18:18:19",
+    "bill_amount": 1430,
+    "saved_amount": 360
+  },
+  {
+    "id": "red_200",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_16",
+    "offer_id": "off_39",
+    "date": "2026-11-19",
+    "time": "21:01:09",
+    "bill_amount": 1250,
+    "saved_amount": 190
+  },
+  {
+    "id": "red_201",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_12",
+    "offer_id": "off_29",
+    "date": "2026-11-19",
+    "time": "21:29:56",
+    "bill_amount": 970,
+    "saved_amount": 210
+  },
+  {
+    "id": "red_202",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-11-19",
+    "time": "22:05:54",
+    "bill_amount": 670,
+    "saved_amount": 200
+  },
+  {
+    "id": "red_203",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_16",
+    "offer_id": "off_41",
+    "date": "2026-11-20",
+    "time": "17:16:46",
+    "bill_amount": 2480,
+    "saved_amount": 550
+  },
+  {
+    "id": "red_204",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-11-20",
+    "time": "18:38:11",
+    "bill_amount": 3720,
+    "saved_amount": 800
+  },
+  {
+    "id": "red_205",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_08",
+    "offer_id": "off_21",
+    "date": "2026-11-20",
+    "time": "18:42:21",
+    "bill_amount": 460,
+    "saved_amount": 180
+  },
+  {
+    "id": "red_206",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_19",
+    "offer_id": "off_47",
+    "date": "2026-11-20",
+    "time": "21:01:19",
+    "bill_amount": 5100,
+    "saved_amount": 1530
+  },
+  {
+    "id": "red_207",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_13",
+    "offer_id": "off_31",
+    "date": "2026-11-21",
+    "time": "13:35:33",
+    "bill_amount": 4580,
+    "saved_amount": 1370
+  },
+  {
+    "id": "red_208",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-11-21",
+    "time": "15:14:02",
+    "bill_amount": 4090,
+    "saved_amount": 750
+  },
+  {
+    "id": "red_209",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_03",
+    "offer_id": "off_09",
+    "date": "2026-11-21",
+    "time": "20:36:39",
+    "bill_amount": 4330,
+    "saved_amount": 850
+  },
+  {
+    "id": "red_210",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-11-22",
+    "time": "20:28:44",
+    "bill_amount": 5260,
+    "saved_amount": 2400
+  },
+  {
+    "id": "red_211",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-11-23",
+    "time": "12:30:00",
+    "bill_amount": 1970,
+    "saved_amount": 300
+  },
+  {
+    "id": "red_212",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-11-23",
+    "time": "12:53:23",
+    "bill_amount": 1980,
+    "saved_amount": 300
+  },
+  {
+    "id": "red_213",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_15",
+    "offer_id": "off_36",
+    "date": "2026-11-23",
+    "time": "13:38:21",
+    "bill_amount": 5190,
+    "saved_amount": 2380
+  },
+  {
+    "id": "red_214",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_33",
+    "date": "2026-11-23",
+    "time": "13:56:14",
+    "bill_amount": 8300,
+    "saved_amount": 1660
+  },
+  {
+    "id": "red_215",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-11-23",
+    "time": "15:18:07",
+    "bill_amount": 3050,
+    "saved_amount": 460
+  },
+  {
+    "id": "red_216",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-11-24",
+    "time": "12:11:20",
+    "bill_amount": 7430,
+    "saved_amount": 1860
+  },
+  {
+    "id": "red_217",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-11-24",
+    "time": "13:46:54",
+    "bill_amount": 2510,
+    "saved_amount": 630
+  },
+  {
+    "id": "red_218",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_16",
+    "offer_id": "off_40",
+    "date": "2026-11-24",
+    "time": "17:19:11",
+    "bill_amount": 1090,
+    "saved_amount": 470
+  },
+  {
+    "id": "red_219",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-11-24",
+    "time": "18:18:43",
+    "bill_amount": 750,
+    "saved_amount": 150
+  },
+  {
+    "id": "red_220",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-11-24",
+    "time": "19:43:21",
+    "bill_amount": 680,
+    "saved_amount": 200
+  },
+  {
+    "id": "red_221",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_09",
+    "offer_id": "off_23",
+    "date": "2026-11-24",
+    "time": "19:50:02",
+    "bill_amount": 2140,
+    "saved_amount": 540
+  },
+  {
+    "id": "red_222",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_16",
+    "offer_id": "off_41",
+    "date": "2026-11-25",
+    "time": "13:36:23",
+    "bill_amount": 2760,
+    "saved_amount": 660
+  },
+  {
+    "id": "red_223",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_16",
+    "offer_id": "off_41",
+    "date": "2026-11-25",
+    "time": "13:52:17",
+    "bill_amount": 1930,
+    "saved_amount": 360
+  },
+  {
+    "id": "red_224",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_16",
+    "offer_id": "off_39",
+    "date": "2026-11-25",
+    "time": "14:45:46",
+    "bill_amount": 860,
+    "saved_amount": 130
+  },
+  {
+    "id": "red_225",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-11-25",
+    "time": "21:27:47",
+    "bill_amount": 1690,
+    "saved_amount": 420
+  },
+  {
+    "id": "red_226",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_03",
+    "offer_id": "off_09",
+    "date": "2026-11-25",
+    "time": "21:50:17",
+    "bill_amount": 4360,
+    "saved_amount": 1150
+  },
+  {
+    "id": "red_227",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_06",
+    "offer_id": "off_15",
+    "date": "2026-11-26",
+    "time": "19:29:05",
+    "bill_amount": 1200,
+    "saved_amount": 460
+  },
+  {
+    "id": "red_228",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-11-26",
+    "time": "19:55:05",
+    "bill_amount": 4700,
+    "saved_amount": 1870
+  },
+  {
+    "id": "red_229",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_16",
+    "offer_id": "off_40",
+    "date": "2026-11-26",
+    "time": "21:40:39",
+    "bill_amount": 580,
+    "saved_amount": 230
+  },
+  {
+    "id": "red_230",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-11-27",
+    "time": "13:00:07",
+    "bill_amount": 2290,
+    "saved_amount": 340
+  },
+  {
+    "id": "red_231",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_20",
+    "offer_id": "off_49",
+    "date": "2026-11-27",
+    "time": "17:42:48",
+    "bill_amount": 8480,
+    "saved_amount": 3350
+  },
+  {
+    "id": "red_232",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_16",
+    "offer_id": "off_40",
+    "date": "2026-11-27",
+    "time": "21:13:27",
+    "bill_amount": 740,
+    "saved_amount": 310
+  },
+  {
+    "id": "red_233",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_20",
+    "offer_id": "off_50",
+    "date": "2026-11-27",
+    "time": "21:37:42",
+    "bill_amount": 4690,
+    "saved_amount": 940
+  },
+  {
+    "id": "red_234",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_06",
+    "offer_id": "off_16",
+    "date": "2026-11-27",
+    "time": "22:36:49",
+    "bill_amount": 2600,
+    "saved_amount": 520
+  },
+  {
+    "id": "red_235",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-11-28",
+    "time": "21:37:34",
+    "bill_amount": 3640,
+    "saved_amount": 950
+  },
+  {
+    "id": "red_236",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-11-29",
+    "time": "13:17:18",
+    "bill_amount": 4750,
+    "saved_amount": 1160
+  },
+  {
+    "id": "red_237",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-11-29",
+    "time": "22:16:33",
+    "bill_amount": 4060,
+    "saved_amount": 900
+  },
+  {
+    "id": "red_238",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_12",
+    "offer_id": "off_29",
+    "date": "2026-11-30",
+    "time": "14:27:17",
+    "bill_amount": 1010,
+    "saved_amount": 190
+  },
+  {
+    "id": "red_239",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-11-30",
+    "time": "17:49:30",
+    "bill_amount": 3770,
+    "saved_amount": 1050
+  },
+  {
+    "id": "red_240",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-11-30",
+    "time": "19:45:33",
+    "bill_amount": 2200,
+    "saved_amount": 550
+  },
+  {
+    "id": "red_241",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_10",
+    "offer_id": "off_26",
+    "date": "2026-11-30",
+    "time": "21:12:30",
+    "bill_amount": 2500,
+    "saved_amount": 750
+  },
+  {
+    "id": "red_242",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-12-01",
+    "time": "12:51:42",
+    "bill_amount": 3680,
+    "saved_amount": 550
+  },
+  {
+    "id": "red_243",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-12-01",
+    "time": "15:49:08",
+    "bill_amount": 4370,
+    "saved_amount": 870
+  },
+  {
+    "id": "red_244",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-12-01",
+    "time": "18:14:16",
+    "bill_amount": 1760,
+    "saved_amount": 720
+  },
+  {
+    "id": "red_245",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-12-01",
+    "time": "20:44:46",
+    "bill_amount": 3190,
+    "saved_amount": 1390
+  },
+  {
+    "id": "red_246",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_11",
+    "offer_id": "off_27",
+    "date": "2026-12-01",
+    "time": "21:53:46",
+    "bill_amount": 5420,
+    "saved_amount": 1360
+  },
+  {
+    "id": "red_247",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-12-02",
+    "time": "17:36:02",
+    "bill_amount": 3220,
+    "saved_amount": 1350
+  },
+  {
+    "id": "red_248",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_15",
+    "offer_id": "off_36",
+    "date": "2026-12-02",
+    "time": "18:05:04",
+    "bill_amount": 5040,
+    "saved_amount": 1960
+  },
+  {
+    "id": "red_249",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_09",
+    "date": "2026-12-03",
+    "time": "17:32:26",
+    "bill_amount": 3260,
+    "saved_amount": 640
+  },
+  {
+    "id": "red_250",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_06",
+    "offer_id": "off_17",
+    "date": "2026-12-03",
+    "time": "20:23:12",
+    "bill_amount": 1390,
+    "saved_amount": 270
+  },
+  {
+    "id": "red_251",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-12-03",
+    "time": "20:37:24",
+    "bill_amount": 2870,
+    "saved_amount": 430
+  },
+  {
+    "id": "red_252",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_16",
+    "offer_id": "off_39",
+    "date": "2026-12-04",
+    "time": "13:58:18",
+    "bill_amount": 1310,
+    "saved_amount": 200
+  },
+  {
+    "id": "red_253",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_15",
+    "offer_id": "off_37",
+    "date": "2026-12-04",
+    "time": "14:05:18",
+    "bill_amount": 3930,
+    "saved_amount": 790
+  },
+  {
+    "id": "red_254",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_16",
+    "offer_id": "off_39",
+    "date": "2026-12-04",
+    "time": "18:44:20",
+    "bill_amount": 1140,
+    "saved_amount": 170
+  },
+  {
+    "id": "red_255",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_17",
+    "offer_id": "off_42",
+    "date": "2026-12-04",
+    "time": "20:51:33",
+    "bill_amount": 9510,
+    "saved_amount": 2380
+  },
+  {
+    "id": "red_256",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_04",
+    "offer_id": "off_10",
+    "date": "2026-12-04",
+    "time": "21:18:05",
+    "bill_amount": 4830,
+    "saved_amount": 970
+  },
+  {
+    "id": "red_257",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_04",
+    "offer_id": "off_12",
+    "date": "2026-12-05",
+    "time": "21:59:42",
+    "bill_amount": 4430,
+    "saved_amount": 830
+  },
+  {
+    "id": "red_258",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_01",
+    "offer_id": "off_01",
+    "date": "2026-12-07",
+    "time": "12:30:59",
+    "bill_amount": 3710,
+    "saved_amount": 1740
+  },
+  {
+    "id": "red_259",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_02",
+    "offer_id": "off_04",
+    "date": "2026-12-07",
+    "time": "13:07:02",
+    "bill_amount": 2460,
+    "saved_amount": 1020
+  },
+  {
+    "id": "red_260",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-12-07",
+    "time": "14:13:38",
+    "bill_amount": 2430,
+    "saved_amount": 450
+  },
+  {
+    "id": "red_261",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-12-07",
+    "time": "15:19:10",
+    "bill_amount": 5250,
+    "saved_amount": 1300
+  },
+  {
+    "id": "red_262",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_08",
+    "offer_id": "off_21",
+    "date": "2026-12-07",
+    "time": "18:05:35",
+    "bill_amount": 560,
+    "saved_amount": 240
+  },
+  {
+    "id": "red_263",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-12-07",
+    "time": "18:25:48",
+    "bill_amount": 2690,
+    "saved_amount": 490
+  },
+  {
+    "id": "red_264",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-12-07",
+    "time": "18:29:38",
+    "bill_amount": 4130,
+    "saved_amount": 1860
+  },
+  {
+    "id": "red_265",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-12-07",
+    "time": "18:54:51",
+    "bill_amount": 1330,
+    "saved_amount": 580
+  },
+  {
+    "id": "red_266",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-12-07",
+    "time": "22:25:18",
+    "bill_amount": 2390,
+    "saved_amount": 360
+  },
+  {
+    "id": "red_267",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_05",
+    "offer_id": "off_13",
+    "date": "2026-12-08",
+    "time": "12:09:11",
+    "bill_amount": 4580,
+    "saved_amount": 900
+  },
+  {
+    "id": "red_268",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_19",
+    "offer_id": "off_48",
+    "date": "2026-12-08",
+    "time": "12:54:38",
+    "bill_amount": 4460,
+    "saved_amount": 1220
+  },
+  {
+    "id": "red_269",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_07",
+    "offer_id": "off_18",
+    "date": "2026-12-08",
+    "time": "14:21:55",
+    "bill_amount": 470,
+    "saved_amount": 110
+  },
+  {
+    "id": "red_270",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_01",
+    "offer_id": "off_01",
+    "date": "2026-12-08",
+    "time": "15:30:03",
+    "bill_amount": 6060,
+    "saved_amount": 2710
+  },
+  {
+    "id": "red_271",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_07",
+    "offer_id": "off_20",
+    "date": "2026-12-08",
+    "time": "20:59:35",
+    "bill_amount": 710,
+    "saved_amount": 210
+  },
+  {
+    "id": "red_272",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_15",
+    "offer_id": "off_36",
+    "date": "2026-12-08",
+    "time": "22:02:59",
+    "bill_amount": 3890,
+    "saved_amount": 1710
+  },
+  {
+    "id": "red_273",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-12-08",
+    "time": "22:05:53",
+    "bill_amount": 2230,
+    "saved_amount": 330
+  },
+  {
+    "id": "red_274",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_08",
+    "offer_id": "off_22",
+    "date": "2026-12-09",
+    "time": "12:28:37",
+    "bill_amount": 960,
+    "saved_amount": 190
+  },
+  {
+    "id": "red_275",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_12",
+    "offer_id": "off_30",
+    "date": "2026-12-09",
+    "time": "12:58:19",
+    "bill_amount": 750,
+    "saved_amount": 150
+  },
+  {
+    "id": "red_276",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-12-09",
+    "time": "20:43:03",
+    "bill_amount": 1750,
+    "saved_amount": 790
+  },
+  {
+    "id": "red_277",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_02",
+    "offer_id": "off_05",
+    "date": "2026-12-09",
+    "time": "22:08:39",
+    "bill_amount": 2630,
+    "saved_amount": 660
+  },
+  {
+    "id": "red_278",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-12-10",
+    "time": "13:32:20",
+    "bill_amount": 2700,
+    "saved_amount": 400
+  },
+  {
+    "id": "red_279",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_14",
+    "offer_id": "off_33",
+    "date": "2026-12-10",
+    "time": "14:32:06",
+    "bill_amount": 4460,
+    "saved_amount": 890
+  },
+  {
+    "id": "red_280",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-12-10",
+    "time": "21:08:06",
+    "bill_amount": 4760,
+    "saved_amount": 1140
+  },
+  {
+    "id": "red_281",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_18",
+    "offer_id": "off_46",
+    "date": "2026-12-10",
+    "time": "21:25:13",
+    "bill_amount": 2110,
+    "saved_amount": 440
+  },
+  {
+    "id": "red_282",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_15",
+    "offer_id": "off_37",
+    "date": "2026-12-11",
+    "time": "17:57:31",
+    "bill_amount": 5090,
+    "saved_amount": 1020
+  },
+  {
+    "id": "red_283",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_19",
+    "offer_id": "off_48",
+    "date": "2026-12-11",
+    "time": "18:55:23",
+    "bill_amount": 3150,
+    "saved_amount": 860
+  },
+  {
+    "id": "red_284",
+    "customer_id": "cust_07",
+    "merchant_id": "merch_02",
+    "offer_id": "off_06",
+    "date": "2026-12-12",
+    "time": "18:25:41",
+    "bill_amount": 2440,
+    "saved_amount": 550
+  },
+  {
+    "id": "red_285",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_08",
+    "offer_id": "off_21",
+    "date": "2026-12-12",
+    "time": "20:25:20",
+    "bill_amount": 400,
+    "saved_amount": 180
+  },
+  {
+    "id": "red_286",
+    "customer_id": "cust_05",
+    "merchant_id": "merch_01",
+    "offer_id": "off_03",
+    "date": "2026-12-13",
+    "time": "14:22:18",
+    "bill_amount": 4400,
+    "saved_amount": 1120
+  },
+  {
+    "id": "red_287",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_14",
+    "offer_id": "off_34",
+    "date": "2026-12-13",
+    "time": "19:13:31",
+    "bill_amount": 6260,
+    "saved_amount": 2970
+  },
+  {
+    "id": "red_288",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_11",
+    "offer_id": "off_28",
+    "date": "2026-12-14",
+    "time": "13:43:23",
+    "bill_amount": 4070,
+    "saved_amount": 1820
+  },
+  {
+    "id": "red_289",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_16",
+    "offer_id": "off_39",
+    "date": "2026-12-14",
+    "time": "18:13:25",
+    "bill_amount": 820,
+    "saved_amount": 120
+  },
+  {
+    "id": "red_290",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_17",
+    "offer_id": "off_43",
+    "date": "2026-12-14",
+    "time": "19:21:06",
+    "bill_amount": 4010,
+    "saved_amount": 1090
+  },
+  {
+    "id": "red_291",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_18",
+    "offer_id": "off_45",
+    "date": "2026-12-15",
+    "time": "17:07:45",
+    "bill_amount": 1650,
+    "saved_amount": 770
+  },
+  {
+    "id": "red_292",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-12-15",
+    "time": "20:27:56",
+    "bill_amount": 4820,
+    "saved_amount": 960
+  },
+  {
+    "id": "red_293",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_01",
+    "offer_id": "off_02",
+    "date": "2026-12-15",
+    "time": "21:25:56",
+    "bill_amount": 2910,
+    "saved_amount": 580
+  },
+  {
+    "id": "red_294",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-12-15",
+    "time": "21:36:59",
+    "bill_amount": 3660,
+    "saved_amount": 550
+  },
+  {
+    "id": "red_295",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_05",
+    "offer_id": "off_14",
+    "date": "2026-12-16",
+    "time": "12:48:11",
+    "bill_amount": 3650,
+    "saved_amount": 550
+  },
+  {
+    "id": "red_296",
+    "customer_id": "cust_02",
+    "merchant_id": "merch_15",
+    "offer_id": "off_37",
+    "date": "2026-12-16",
+    "time": "14:43:51",
+    "bill_amount": 4890,
+    "saved_amount": 980
+  },
+  {
+    "id": "red_297",
+    "customer_id": "cust_03",
+    "merchant_id": "merch_03",
+    "offer_id": "off_08",
+    "date": "2026-12-16",
+    "time": "15:23:59",
+    "bill_amount": 3440,
+    "saved_amount": 520
+  },
+  {
+    "id": "red_298",
+    "customer_id": "cust_04",
+    "merchant_id": "merch_10",
+    "offer_id": "off_25",
+    "date": "2026-12-16",
+    "time": "17:22:55",
+    "bill_amount": 2110,
+    "saved_amount": 850
+  },
+  {
+    "id": "red_299",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_08",
+    "offer_id": "off_22",
+    "date": "2026-12-16",
+    "time": "18:18:46",
+    "bill_amount": 1720,
+    "saved_amount": 340
+  },
+  {
+    "id": "red_300",
+    "customer_id": "cust_06",
+    "merchant_id": "merch_03",
+    "offer_id": "off_09",
+    "date": "2026-12-17",
+    "time": "20:43:30",
+    "bill_amount": 4100,
+    "saved_amount": 1130
+  },
+  {
+    "id": "red_301",
+    "customer_id": "cust_01",
+    "merchant_id": "merch_01",
+    "offer_id": "off_01",
+    "date": "2026-12-19",
+    "time": "23:07",
+    "bill_amount": 2800,
+    "saved_amount": 1200
+  }
+]

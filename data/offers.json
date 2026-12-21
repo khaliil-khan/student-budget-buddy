@@ -1,0 +1,800 @@
+[
+  {
+    "id": "off_01",
+    "merchant_id": "merch_01",
+    "title": "Buy 1 Get 1 Free on Lakeside BBQ Platters",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 2800
+  },
+  {
+    "id": "off_02",
+    "merchant_id": "merch_01",
+    "title": "20% Off on Fresh Khanpur Catch Fish & Grills",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2200
+  },
+  {
+    "id": "off_03",
+    "merchant_id": "merch_01",
+    "title": "Free Mint Margarita with Family Dinner Platter",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 2600
+  },
+  {
+    "id": "off_04",
+    "merchant_id": "merch_02",
+    "title": "Buy 1 Large Crown Crust Pizza Get 1 Regular Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2100
+  },
+  {
+    "id": "off_05",
+    "merchant_id": "merch_02",
+    "title": "25% Student Discount on All Bihari Roll Platters",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 1200
+  },
+  {
+    "id": "off_06",
+    "merchant_id": "merch_02",
+    "title": "Free Loaded Fries & 1.5L Drink on Any Large Pizza",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 1600
+  },
+  {
+    "id": "off_07",
+    "merchant_id": "merch_03",
+    "title": "Buy 1 Get 1 Free on Gourmet Stuffed Burgers",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 1400
+  },
+  {
+    "id": "off_08",
+    "merchant_id": "merch_03",
+    "title": "15% Off Total Dine-in Bill",
+    "type": "percent_off",
+    "value": 15,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 1800
+  },
+  {
+    "id": "off_09",
+    "merchant_id": "merch_03",
+    "title": "Free Molten Lava Cake with Signature Steak Platter",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 2200
+  },
+  {
+    "id": "off_10",
+    "merchant_id": "merch_04",
+    "title": "20% Off Weekend Lakeview Buffet & Dining",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 3200
+  },
+  {
+    "id": "off_11",
+    "merchant_id": "merch_04",
+    "title": "Buy 1 Get 1 Free on Gandhara Lake Mocktails",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 1000
+  },
+  {
+    "id": "off_12",
+    "merchant_id": "merch_04",
+    "title": "Free Gourmet Dessert with Shinwari Karahi Feast",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 2800
+  },
+  {
+    "id": "off_13",
+    "merchant_id": "merch_05",
+    "title": "Free Half Dozen Seekh Kababs with 1KG Mutton Karahi",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 3200
+  },
+  {
+    "id": "off_14",
+    "merchant_id": "merch_05",
+    "title": "15% Off on PAF-IAST Student Group Dine-in",
+    "type": "percent_off",
+    "value": 15,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2000
+  },
+  {
+    "id": "off_15",
+    "merchant_id": "merch_06",
+    "title": "Buy 1 Get 1 Free on Artisanal Hazelnut Lattes & Frappes",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 900
+  },
+  {
+    "id": "off_16",
+    "merchant_id": "merch_06",
+    "title": "20% Off on Thin-Crust Woodfire Pizza & Paninis",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 1400
+  },
+  {
+    "id": "off_17",
+    "merchant_id": "merch_06",
+    "title": "Free Warm Fudgy Brownie with Hot Caramel Macchiato",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 1100
+  },
+  {
+    "id": "off_18",
+    "merchant_id": "merch_07",
+    "title": "Buy 2 Doodh Patti Chais Get 1 Samosa Platter Free",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "min_bill": 350
+  },
+  {
+    "id": "off_19",
+    "merchant_id": "merch_07",
+    "title": "Buy 1 Get 1 Free on Crispy Chicken Paratha Rolls",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 500
+  },
+  {
+    "id": "off_20",
+    "merchant_id": "merch_07",
+    "title": "30% Off Evening Study Snacks (PAF-IAST Special)",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 400
+  },
+  {
+    "id": "off_21",
+    "merchant_id": "merch_08",
+    "title": "Buy 1 Special Malai Matka Chai Get 1 Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 300
+  },
+  {
+    "id": "off_22",
+    "merchant_id": "merch_08",
+    "title": "20% Off on Chicken Biryani & Karahi Platters",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 800
+  },
+  {
+    "id": "off_23",
+    "merchant_id": "merch_09",
+    "title": "25% Off Sunset Coffee & Appetizer Baskets",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 1200
+  },
+  {
+    "id": "off_24",
+    "merchant_id": "merch_09",
+    "title": "Buy 1 Get 1 Free on Lakeview Club Sandwiches",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 1100
+  },
+  {
+    "id": "off_25",
+    "merchant_id": "merch_10",
+    "title": "Buy 1 Executive Haircut Get Beard Grooming Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 1000
+  },
+  {
+    "id": "off_26",
+    "merchant_id": "merch_10",
+    "title": "30% Off on Facial Cleansing & Herbal Grooming Package",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2200
+  },
+  {
+    "id": "off_27",
+    "merchant_id": "merch_11",
+    "title": "25% Off on Hydrafacial & Deep Skin Glow Session",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2800
+  },
+  {
+    "id": "off_28",
+    "merchant_id": "merch_11",
+    "title": "Buy 1 Deluxe Manicure Get Deluxe Pedicure Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2000
+  },
+  {
+    "id": "off_29",
+    "merchant_id": "merch_12",
+    "title": "Buy 1 Modern Fade Cut Get Beard Shave & Wash Free",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 700
+  },
+  {
+    "id": "off_30",
+    "merchant_id": "merch_12",
+    "title": "20% Off All Student Grooming & Styling Services",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 600
+  },
+  {
+    "id": "off_31",
+    "merchant_id": "merch_13",
+    "title": "30% Off Event Makeup & Professional Hair Styling",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 3500
+  },
+  {
+    "id": "off_32",
+    "merchant_id": "merch_13",
+    "title": "Buy 1 Hair Protein Keratin Session Get 1 Hot Oil Spa Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 4500
+  },
+  {
+    "id": "off_33",
+    "merchant_id": "merch_14",
+    "title": "20% Off on Ready-to-Wear Eastern Kurta Collection",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 4000
+  },
+  {
+    "id": "off_34",
+    "merchant_id": "merch_14",
+    "title": "Buy 1 Luxury Attar/Perfume Get 1 Body Spray Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 3200
+  },
+  {
+    "id": "off_35",
+    "merchant_id": "merch_14",
+    "title": "15% Off Total Unstitched Winter/Summer Fabric",
+    "type": "percent_off",
+    "value": 15,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 5500
+  },
+  {
+    "id": "off_36",
+    "merchant_id": "merch_15",
+    "title": "Buy 1 Graphic Tee Get 1 at 100% Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2600
+  },
+  {
+    "id": "off_37",
+    "merchant_id": "merch_15",
+    "title": "20% Student Discount on All Casual Denim & Hoodies",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 3500
+  },
+  {
+    "id": "off_38",
+    "merchant_id": "merch_15",
+    "title": "Free University Canvas Bag with Purchases Over PKR 4,500",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "min_bill": 4500
+  },
+  {
+    "id": "off_39",
+    "merchant_id": "merch_16",
+    "title": "15% Off Engineering Lab Notebooks & Tech Stationery",
+    "type": "percent_off",
+    "value": 15,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 600
+  },
+  {
+    "id": "off_40",
+    "merchant_id": "merch_16",
+    "title": "Buy 3 Semester Project Notebooks Get 1 Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 500
+  },
+  {
+    "id": "off_41",
+    "merchant_id": "merch_16",
+    "title": "Free 32GB Flash Drive on Semester Project Printing & Binding",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 1400
+  },
+  {
+    "id": "off_42",
+    "merchant_id": "merch_17",
+    "title": "25% Off Formal Blazers, University Uniforms & Shoes",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 4500
+  },
+  {
+    "id": "off_43",
+    "merchant_id": "merch_17",
+    "title": "Buy 1 Pair of Formal Trousers Get Silk Tie Free",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 2200
+  },
+  {
+    "id": "off_44",
+    "merchant_id": "merch_18",
+    "title": "50% Off Semester Student Gym Membership Pass",
+    "type": "percent_off",
+    "value": 50,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "min_bill": 2000
+  },
+  {
+    "id": "off_45",
+    "merchant_id": "merch_18",
+    "title": "Buy 1 Month Pass Get 1 Gym Buddy Month Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 1500
+  },
+  {
+    "id": "off_46",
+    "merchant_id": "merch_18",
+    "title": "Free Body Composition & Diet Blueprint Assessment",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "min_bill": 1200
+  },
+  {
+    "id": "off_47",
+    "merchant_id": "merch_19",
+    "title": "30% Off Quarterly Weight Training & Cardio Package",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "min_bill": 4000
+  },
+  {
+    "id": "off_48",
+    "merchant_id": "merch_19",
+    "title": "Buy 1 Month Admission Get Free Protein Shaker Bottle",
+    "type": "free_item",
+    "value": 1,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "off_49",
+    "merchant_id": "merch_20",
+    "title": "Buy 2 Months Gym Membership Get 1 Month Free",
+    "type": "bogo",
+    "value": 1,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "min_bill": 4800
+  },
+  {
+    "id": "off_50",
+    "merchant_id": "merch_20",
+    "title": "20% Off Student Strength & Powerlifting Admission",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "min_bill": 2800
+  }
+]

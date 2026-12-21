@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cust_01",
+    "name": "Khalil",
+    "university": "PAF-IAST",
+    "department": "Cyber Security",
+    "area": "PAF-IAST Campus Hostels, Mang Haripur",
+    "membership_tier": "platinum",
+    "interests": [
+      "cafe",
+      "fitness",
+      "restaurant"
+    ]
+  },
+  {
+    "id": "cust_02",
+    "name": "Hatib",
+    "university": "PAF-IAST",
+    "department": "Software Engineering",
+    "area": "Khanpur Road, Haripur",
+    "membership_tier": "gold",
+    "interests": [
+      "cafe",
+      "restaurant",
+      "retail"
+    ]
+  },
+  {
+    "id": "cust_03",
+    "name": "Zubash",
+    "university": "PAF-IAST",
+    "department": "Computer Science",
+    "area": "Circular Road, Haripur",
+    "membership_tier": "gold",
+    "interests": [
+      "cafe",
+      "retail",
+      "salon"
+    ]
+  },
+  {
+    "id": "cust_04",
+    "name": "Alishba",
+    "university": "PAF-IAST",
+    "department": "Data Science & AI",
+    "area": "PAF-IAST Girls Hostel, Mang Haripur",
+    "membership_tier": "platinum",
+    "interests": [
+      "cafe",
+      "restaurant",
+      "salon"
+    ]
+  },
+  {
+    "id": "cust_05",
+    "name": "Ijlal",
+    "university": "PAF-IAST",
+    "department": "Electrical Engineering & IoT",
+    "area": "Khalabat Township (KTS), Haripur",
+    "membership_tier": "classic",
+    "interests": [
+      "fitness",
+      "restaurant",
+      "retail"
+    ]
+  },
+  {
+    "id": "cust_06",
+    "name": "Khuzymah",
+    "university": "PAF-IAST",
+    "department": "Robotics & Automation",
+    "area": "PAF-IAST Hostels, Mang Haripur",
+    "membership_tier": "gold",
+    "interests": [
+      "cafe",
+      "fitness",
+      "restaurant"
+    ]
+  },
+  {
+    "id": "cust_07",
+    "name": "Hashir",
+    "university": "PAF-IAST",
+    "department": "Software Engineering",
+    "area": "Shah Maqsood / GT Road, Haripur",
+    "membership_tier": "classic",
+    "interests": [
+      "cafe",
+      "restaurant",
+      "retail"
+    ]
+  }
+]
