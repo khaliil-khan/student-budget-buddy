@@ -1,6 +1,27 @@
-# 🇵🇰 Student Budget Buddy
-### Pakistan Lifestyle Deals & Smart Budgeting Platform
+# Student Budget Buddy
+### PAF-IAST Haripur Edition — Campus Deals & Smart Budgeting Platform
 **Built for DevFest Pakistan '26 Buildathon**
+
+A localized lifestyle discount and allowance-tracking platform built for university students around **PAF-IAST (Mang), Haripur City, and Khanpur Dam**. Everything runs standalone out of the box with a Node.js + Express backend and local JSON datasets — no external API keys required.
+
+---
+
+## Screenshots
+
+### 01 · Coupons & Deals Explorer
+Browse 50 curated student deals across 20 local spots, filter by Haripur zone, category, deal type (`1+1 BOGO`, `% OFF`, `Free Item`), and membership tier.
+
+![Coupons Home Screen](docs/screenshots/coupons-home.jpg)
+
+### 02 · Local Concierge Assistant
+Rule-based conversational deal finder that matches your query, Haripur zone, spending cap, and membership tier to the best local coupon stubs.
+
+![Local Concierge Assistant](docs/screenshots/concierge-assistant.jpg)
+
+### 03 · Allowance Passbook (Ledger)
+Track monthly pocket-money allowance, remaining cap, total savings, claims used, and breakdowns by category and Haripur zone.
+
+![Allowance Ledger Dashboard](docs/screenshots/allowance-ledger.jpg)
 
 ---
 
@@ -13,7 +34,7 @@ It combines:
 1. **Curated Lifestyle Deals**: Hand-picked BOGO (Buy 1 Get 1 Free), flat percentage discounts (15%–30%), and free perks across 5 essential student categories: **Restaurants, Cafes & Chai, Salons & Grooming, Retail & Apparel, and Gym & Fitness**.
 2. **Student Allowance & Budget Health Tracker**: Visual burn rate monitor that compares monthly pocket money against lifestyle spending, displaying cumulative PKR saved and average discount percentages.
 3. **Interactive Instant Redemption Engine**: In-app counter verification with dynamic voucher codes, QR generation, bill input, and automated discount calculation.
-4. **AI "Budget Buddy" Assistant**: A conversational deal finder that takes student location, intent, and PKR budget to recommend the highest-value discounts.
+4. **Local "Budget Buddy" Concierge**: A rule-based conversational deal finder that matches student zone, intent, membership tier, and PKR budget to recommend the highest-value discounts — running completely locally with no external API keys.
 5. **Student Tier System**: A 3-tier membership structure (`Classic`, `Gold`, `Platinum`) that rewards active students with premium unlocks.
 6. **Partner Merchant Hub**: Directory of 20 top Pakistani brands with location maps and active deal counts.
 
@@ -70,16 +91,18 @@ The platform relies on a strict relational data model in `/data`:
 ## 💻 How to Run the Project
 
 ### Production Mode (Recommended)
-Builds the client assets and serves the full application via the Express server on port 5000:
+Builds the client assets and serves the full application via the Express server on port 5001:
 ```bash
+npm install
 npm run build
 node server/index.js
 ```
-Open **`http://localhost:5000`** in your browser.
+Open **`http://localhost:5001`** in your browser.
 
 ### Development Mode
-Runs both the backend API and the Vite frontend dev server with Hot Module Replacement:
+Runs both the backend API (port 5001) and the Vite frontend dev server (port 3000) with Hot Module Replacement:
 ```bash
+npm install
 npm run dev
 ```
 Open **`http://localhost:3000`** in your browser.
